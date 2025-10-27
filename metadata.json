@@ -1,0 +1,5 @@
+{
+  "name": " Sora-2-Plus Prompt Generator 15 (Build vps-githup)",
+  "description": "An advanced UI to generate complex, multi-shot video prompts for the Sora-2-Plus AI model, featuring face, wardrobe, and product locking for consistent video generation.",
+  "requestFramePermissions": []
+}
